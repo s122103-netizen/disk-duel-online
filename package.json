@@ -1,0 +1,10 @@
+{
+  "name": "disk-duel",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ディスクデュエル：静的配信＋WebSocket中継＋スコアボード",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
